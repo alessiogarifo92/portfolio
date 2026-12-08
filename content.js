@@ -102,18 +102,6 @@ window.PORTFOLIO = {
         note: "All data is synthetic. Reading cases in the demo is public; uploads need a demo token (ask me)."
       },
       {
-        id: "linkboard", name: "Linkboard", kind: "Kubernetes lab · Go · in progress",
-        description: "A URL shortener with click statistics, built to learn Kubernetes one concept at a time. The app is deliberately simple and already cloud-native; the real work is the k8s/ folder, one week per topic, from a local kind cluster to Helm, GitOps and observability.",
-        highlights: [
-          "Three services: Go API, Go worker consuming clicks from a Redis queue, nginx frontend; PostgreSQL for links and counters",
-          "Kubernetes-ready from day one: config from environment only, separate liveness and readiness, /version showing which pod answered, graceful shutdown on SIGTERM, distroless non-root images",
-          "8-week plan: Deployments and rollbacks, Services and Ingress, ConfigMaps, Secrets and StatefulSets, probes and HPA, Helm and Argo CD, Prometheus, RBAC and NetworkPolicies, managed cluster with TLS",
-          "Each week: short theory, hand-written manifests, breaking something on purpose, notes on what broke and why"
-        ],
-        stack: ["Go", "Kubernetes", "kind", "PostgreSQL", "Redis", "Docker", "Helm", "Argo CD", "Prometheus"],
-        repo: "https://github.com/alessiogarifo92/linkboard"
-      },
-      {
         id: "drift", name: "Drift CI", kind: "Developer tool · GitHub Action + CLI",
         description: "Checks every pull request for docs and AI-agent context files (AGENTS.md, CLAUDE.md, .cursorrules, Copilot instructions) that still reference something the PR renamed or removed, and flags the exact lines before merge. In 2026 coding agents read those files as input, so a stale doc becomes a bug in generated code.",
         highlights: [
@@ -126,20 +114,24 @@ window.PORTFOLIO = {
         repo: "https://github.com/alessiogarifo92/drift-ci"
       },
       {
-        id: "logic", name: "Logic Daily", kind: "Browser puzzle · Python engine",
-        description: "A daily logic puzzle: guide each beam of light to its letter by placing mirrors. One new puzzle every day plus 500 extra puzzles in five levels, in Italian, English and Dutch. No account and no tracking.",
+        id: "mix", name: "Mix & Splash", kind: "Mobile game (Android, PWA)", featured: true,
+        description: "Casual puzzle game for smartphones: paint pixel-art pictures by sending paint buckets around a conveyor belt that circles the canvas. You only get red, yellow and blue — orange, green and purple come from mixing on the canvas. Offline, no account, in English and Italian.",
         highlights: [
-          "Python engine (rules, solver, generator): every published puzzle is proven to have exactly one solution and the right difficulty",
-          "Published puzzles are locked by SHA-256 hashes, with an erratum flow for revisions",
-          "Framework-free TypeScript client, installable on the Home Screen; Playwright tests on Android and iPhone viewports",
-          "Hosted on Cloudflare Pages with a preview URL for every branch"
+          "100 levels across 10 themed stages, a boss every 10 levels and an album of completed pictures",
+          "Progressive mechanics: frozen pixels, hidden pixels, short conveyor",
+          "Every level ships with a solution verified in simulation; levels are generated and checked in CI",
+          "Guided tutorial and a symbol for every colour (playable for colour-blind players)",
+          "Unit tests with Vitest and end-to-end tests with Playwright; Android build (APK) with Capacitor"
         ],
-        stack: ["Python 3.13", "uv", "TypeScript", "Vite", "Playwright", "Cloudflare Pages"],
+        stack: ["TypeScript", "Phaser 4", "Vite", "Capacitor", "PWA", "Vitest", "Playwright"],
         media: [
-          { src: "assets/projects/ld-og.webp", alt: "Logic Daily: a puzzle with two beams and mirrors" }
+          { src: "assets/projects/ms-map.webp", alt: "Mix & Splash: level map by stage" },
+          { src: "assets/projects/ms-play.webp", alt: "Mix & Splash: level in progress with buckets and conveyor" },
+          { src: "assets/projects/ms-mix.webp", alt: "Mix & Splash: victory screen" },
+          { src: "assets/projects/ms-album.webp", alt: "Mix & Splash: stage album with reward" }
         ],
-        url: "https://logic-daily-cnp.pages.dev",
-        note: "Code in a private repository: available on request."
+        demo: { label: "Play the demo", src: "demos/mix-and-splash/index.html" },
+        note: "Code in a private repository: available on request. The demo is the web build of the same game."
       },
       {
         id: "spesa", name: "SpesaSmart NL", kind: "Full-stack web app (PWA)", featured: true,
@@ -286,18 +278,6 @@ window.PORTFOLIO = {
         note: "Tutti i dati sono sintetici. Leggere i casi nella demo è libero; per caricare fatture serve un token demo (chiedimelo)."
       },
       {
-        id: "linkboard", name: "Linkboard", kind: "Laboratorio Kubernetes · Go · in corso",
-        description: "Un URL shortener con statistiche dei click, costruito per imparare Kubernetes un concetto alla volta. L'app è volutamente semplice e già cloud native; il lavoro vero sta nella cartella k8s/, una settimana per argomento, dal cluster kind locale fino a Helm, GitOps e osservabilità.",
-        highlights: [
-          "Tre servizi: API in Go, worker in Go che consuma i click da una coda Redis, frontend nginx; PostgreSQL per link e contatori",
-          "Pronto per Kubernetes dal primo giorno: configurazione solo da variabili d'ambiente, liveness e readiness separate, /version che mostra quale pod ha risposto, arresto graceful su SIGTERM, immagini distroless non-root",
-          "Piano di 8 settimane: Deployment e rollback, Service e Ingress, ConfigMap, Secret e StatefulSet, probe e HPA, Helm e Argo CD, Prometheus, RBAC e NetworkPolicy, cluster gestito con TLS",
-          "Ogni settimana: teoria breve, manifest scritti a mano, rompere qualcosa di proposito, note su cosa si è rotto e perché"
-        ],
-        stack: ["Go", "Kubernetes", "kind", "PostgreSQL", "Redis", "Docker", "Helm", "Argo CD", "Prometheus"],
-        repo: "https://github.com/alessiogarifo92/linkboard"
-      },
-      {
         id: "drift", name: "Drift CI", kind: "Strumento per sviluppatori · GitHub Action + CLI",
         description: "Controlla ogni pull request alla ricerca di documentazione e file di contesto per agenti AI (AGENTS.md, CLAUDE.md, .cursorrules, istruzioni di Copilot) che citano ancora qualcosa che la PR ha rinominato o rimosso, e segnala le righe esatte prima del merge. Nel 2026 gli agenti di coding leggono questi file come input: un documento obsoleto diventa un bug nel codice generato.",
         highlights: [
@@ -310,20 +290,24 @@ window.PORTFOLIO = {
         repo: "https://github.com/alessiogarifo92/drift-ci"
       },
       {
-        id: "logic", name: "Logic Daily", kind: "Puzzle per browser · motore in Python",
-        description: "Un puzzle di logica quotidiano: si guida ogni raggio di luce alla sua lettera piazzando specchi. Un nuovo puzzle ogni giorno più 500 puzzle extra in cinque livelli, in italiano, inglese e olandese. Nessun account e nessun tracciamento.",
+        id: "mix", name: "Mix & Splash", kind: "Gioco mobile (Android, PWA)", featured: true,
+        description: "Puzzle casual per smartphone: si dipingono immagini in pixel art mandando secchielli di vernice su un nastro attorno alla tela. Ci sono solo rosso, giallo e blu: arancione, verde e viola si ottengono mescolando sulla tela. Gioco offline, senza account, in inglese e italiano.",
         highlights: [
-          "Motore in Python (regole, solutore, generatore): ogni puzzle pubblicato ha una sola soluzione dimostrata e la difficoltà giusta",
-          "I puzzle pubblicati sono bloccati da hash SHA-256, con un flusso di errata per le correzioni",
-          "Client TypeScript senza framework, installabile sulla Home; test Playwright su viewport Android e iPhone",
-          "Ospitato su Cloudflare Pages, con un URL di anteprima per ogni branch"
+          "100 livelli in 10 stage tematici, con boss ogni 10 livelli e album delle immagini completate",
+          "Meccaniche progressive: pixel ghiacciati, pixel nascosti, nastro corto",
+          "Ogni livello ha una soluzione verificata in simulazione, con livelli generati e controllati in CI",
+          "Tutorial guidato, simboli per ogni colore (accessibile a chi distingue male i colori)",
+          "Unit test con Vitest e test end-to-end con Playwright; build Android (APK) con Capacitor"
         ],
-        stack: ["Python 3.13", "uv", "TypeScript", "Vite", "Playwright", "Cloudflare Pages"],
+        stack: ["TypeScript", "Phaser 4", "Vite", "Capacitor", "PWA", "Vitest", "Playwright"],
         media: [
-          { src: "assets/projects/ld-og.webp", alt: "Logic Daily: un puzzle con due raggi e specchi" }
+          { src: "assets/projects/ms-map.webp", alt: "Mix & Splash: mappa dei livelli per stage" },
+          { src: "assets/projects/ms-play.webp", alt: "Mix & Splash: livello in corso con secchielli e nastro" },
+          { src: "assets/projects/ms-mix.webp", alt: "Mix & Splash: schermata di vittoria" },
+          { src: "assets/projects/ms-album.webp", alt: "Mix & Splash: album dello stage con ricompensa" }
         ],
-        url: "https://logic-daily-cnp.pages.dev",
-        note: "Codice in repository privato: disponibile su richiesta."
+        demo: { label: "Gioca la demo", src: "demos/mix-and-splash/index.html" },
+        note: "Codice in repository privato: disponibile su richiesta. La demo è la build web dello stesso gioco."
       },
       {
         id: "spesa", name: "SpesaSmart NL", kind: "Web app full stack (PWA)", featured: true,
