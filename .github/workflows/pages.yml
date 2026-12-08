@@ -23,6 +23,12 @@ jobs:
           mkdir _site
           cp -r index.html styles.css app.js content.js assets demos _site/
           touch _site/.nojekyll
+          # Cache busting: each deploy asks for fresh CSS/JS instead of a copy cached by the browser.
+          v="${GITHUB_SHA::7}"
+          sed -i -e "s|href=\"styles.css\"|href=\"styles.css?v=$v\"|" \
+                 -e "s|src=\"content.js\"|src=\"content.js?v=$v\"|" \
+                 -e "s|src=\"app.js\"|src=\"app.js?v=$v\"|" _site/index.html
+          grep -c "?v=$v" _site/index.html | grep -qx 3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
