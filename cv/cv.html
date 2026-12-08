@@ -4,53 +4,59 @@
 <meta charset="utf-8">
 <title>Alessio Garifo - Full-Stack Software Developer CV</title>
 <meta name="author" content="Alessio Garifo">
-<!-- ATS-friendly CV: one column, standard section headings, real text, no tables, icons or images.
-     Rendered to assets/Alessio_Garifo_CV.pdf by scripts/build-cv.js. -->
+<meta name="keywords" content="Full-Stack Developer, PHP, Laravel, Vue.js, Python, FastAPI, Kubernetes, Helm, Docker, PostgreSQL, MySQL, Google Cloud, GCP, REST API, AI agents, LLM">
+<!-- ATS-friendly CV: one column, standard section headings, real selectable text, no tables, columns, icons or images.
+     Every entry line reads "Title | Organisation, City, Country" followed by its dates, so text extraction keeps them together.
+     Rendered to assets/Alessio_Garifo_CV.pdf by scripts/build-cv.js (CV_PHONE and CV_OUT build a private copy with a phone number). -->
 <style>
-  @page { size: A4; margin: 15mm 16mm 14mm; }
+  @page { size: A4; margin: 14mm 15mm 13mm; }
   * { box-sizing: border-box; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { margin: 0; font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 9.6pt; line-height: 1.38; color: #1a1a1a; }
+  body { margin: 0; font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 9.5pt; line-height: 1.36; color: #1a1a1a; }
   a { color: #1f4e79; text-decoration: none; }
   h1 { font-size: 21pt; line-height: 1.1; margin: 0; color: #1f4e79; letter-spacing: -.2pt; }
   .headline { font-size: 11pt; margin: 3pt 0 4pt; }
-  .contact { font-size: 9pt; color: #444; margin: 0; }
+  .contact { font-size: 9pt; color: #444; margin: 0 0 1pt; }
   .contact span { white-space: nowrap; }
   .contact span + span::before { content: " | "; color: #888; }
-  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .6pt; color: #1f4e79; border-bottom: 1px solid #1f4e79; padding-bottom: 2pt; margin: 12pt 0 6pt; break-after: avoid; }
-  p { margin: 0 0 4pt; }
-  ul { margin: 2pt 0 0; padding-left: 13pt; }
-  li { margin: 0 0 1.6pt; }
-  .skills p { margin: 0 0 2.5pt; }
-  .job { margin: 0 0 7pt; break-inside: avoid; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .6pt; color: #1f4e79; border-bottom: 1px solid #1f4e79; padding-bottom: 2pt; margin: 11pt 0 5pt; break-after: avoid; }
+  p { margin: 0 0 3pt; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin: 0 0 1.5pt; padding-left: 1pt; }
+  /* Skills: label in a fixed-width hanging column, so every list starts at the same x and wrapped lines align. */
+  .skill { display: flex; margin: 0 0 2.5pt; }
+  .skill b { flex: 0 0 31mm; }
+  .skill span { flex: 1; }
+  .entry { margin: 0 0 6pt; break-inside: avoid; }
   .row { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; }
   .row .date { white-space: nowrap; color: #555; font-size: 9pt; }
-  .stack { color: #444; font-size: 9pt; margin-top: 1pt; }
-  .proj { margin: 0 0 5pt; break-inside: avoid; }
+  .tech { color: #444; font-size: 9pt; margin: 1pt 0 0; }
+  .tight { margin-bottom: 3pt; }
 </style>
 </head>
 <body>
 
 <h1>Alessio Garifo</h1>
-<p class="headline">Full-Stack Software Developer | PHP, Laravel, Vue.js, MySQL, Google Cloud</p>
-<p class="contact"><span>Amsterdam, Netherlands</span><span><a href="mailto:alessiogarifo92@gmail.com">alessiogarifo92@gmail.com</a></span><span>Portfolio: <a href="https://alessiogarifo92.github.io/portfolio/">alessiogarifo92.github.io/portfolio</a></span></p>
+<p class="headline">Full-Stack Software Developer | PHP, Laravel, Vue.js, Python, Kubernetes, Google Cloud</p>
+<p class="contact" id="contact"><span>Amsterdam, Netherlands</span><span><a href="mailto:alessiogarifo92@gmail.com">alessiogarifo92@gmail.com</a></span><span>Portfolio: <a href="https://alessiogarifo92.github.io/portfolio/">alessiogarifo92.github.io/portfolio</a></span></p>
 <p class="contact"><span>LinkedIn: <a href="https://www.linkedin.com/in/alessio-garifo-a89697128/">linkedin.com/in/alessio-garifo-a89697128</a></span><span>GitHub: <a href="https://github.com/alessiogarifo92">github.com/alessiogarifo92</a></span></p>
 
 <h2>Summary</h2>
-<p>Full-Stack Developer with 5 years of experience building and maintaining production web applications with PHP/Laravel, Vue.js and MySQL on Google Cloud. Strong in REST API design, third-party integrations, legacy modernization and ticket-driven troubleshooting, with hands-on use of AI coding assistants and AI agent workflows.</p>
+<p>Full-Stack Developer with 5 years of professional experience building and maintaining production web applications with PHP/Laravel, Vue.js and MySQL on Google Cloud. Strong in REST API design, third-party integrations, legacy modernization and ticket-driven troubleshooting. Builds backend services in Python (FastAPI) and deploys them on Kubernetes with Helm, including an AI agent for invoice checking with guardrails, evals and a hash-chained audit log. Uses AI coding assistants and agent workflows every day.</p>
 
-<h2>Technical Skills</h2>
-<div class="skills">
-  <p><b>Backend:</b> PHP, Laravel, Python, FastAPI, RESTful APIs, job queues, OOP, MVC architecture, third-party API integrations</p>
-  <p><b>Frontend:</b> Vue.js, JavaScript (ES6+), TypeScript, HTML5, CSS3 / SASS, Tailwind CSS, Bootstrap, jQuery</p>
-  <p><b>Databases:</b> MySQL, PostgreSQL, SQLite, database design, query optimization, caching / buffering strategies</p>
-  <p><b>Cloud &amp; DevOps:</b> Google Cloud Platform (GCP), Linux (Ubuntu), Git, GitHub Actions (CI/CD), VMware vSphere, Docker, Kubernetes, Helm, Cloudflare</p>
-  <p><b>AI &amp; Automation:</b> AI coding assistants (Claude Code), agent-based workflows, MCP integrations, LLM API integration, guarded LLM agents, evals and tracing (Langfuse), prompt design</p>
-  <p><b>Practices:</b> Issue-driven development, debugging and root-cause analysis, refactoring, automated testing, technical support, SLA-based ticketing</p>
-</div>
+<h2>Skills</h2>
+<p class="skill"><b>Languages:</b> <span>PHP, Python, JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3 / SASS</span></p>
+<p class="skill"><b>Backend:</b> <span>Laravel, FastAPI, RESTful APIs, SQLAlchemy, Alembic, background job queues, OOP, MVC architecture, third-party API integrations</span></p>
+<p class="skill"><b>Frontend:</b> <span>Vue.js, Vite, Tailwind CSS, Bootstrap, jQuery</span></p>
+<p class="skill"><b>Databases:</b> <span>MySQL, PostgreSQL, SQLite, Redis, database design, query optimization, caching / buffering strategies</span></p>
+<p class="skill"><b>Cloud &amp; DevOps:</b> <span>Google Cloud Platform (GCP), Docker, Kubernetes, Helm, GitHub Actions (CI/CD), Linux (Ubuntu), Git, VMware vSphere, Cloudflare</span></p>
+<p class="skill"><b>Kubernetes:</b> <span>Deployments, Services, StatefulSets, Jobs and CronJobs, Gateway API (Envoy), probes, PodDisruptionBudgets, NetworkPolicies, Pod Security (restricted), kind, kube-linter, Trivy</span></p>
+<p class="skill"><b>AI &amp; LLM:</b> <span>LLM API integration (Gemini, Claude), AI agents with tool use and guardrails, evals, tracing (Langfuse), prompt-injection defenses, AI coding assistants (Claude Code), MCP integrations</span></p>
+<p class="skill"><b>Testing &amp; Quality:</b> <span>pytest, mypy, ruff, Vitest, Playwright, automated testing in CI, code review, refactoring</span></p>
+<p class="skill"><b>Practices:</b> <span>Issue-driven development, debugging and root-cause analysis, technical support, SLA-based ticketing</span></p>
 
 <h2>Professional Experience</h2>
-<div class="job">
+<div class="entry">
   <div class="row"><span><b>Full Stack Developer</b> | Flexpedia, Haarlem, Netherlands</span><span class="date">02/2024 - Present</span></div>
   <ul>
     <li>Develop and maintain a large legacy business platform across backend (PHP/Laravel) and frontend (Vue.js), improving stability and reliability.</li>
@@ -60,7 +66,7 @@
     <li>Contribute to the project's AI transition and drive automation and process-optimization initiatives.</li>
   </ul>
 </div>
-<div class="job">
+<div class="entry">
   <div class="row"><span><b>Back End Developer</b> | Massimi Sistemi, Siena, Italy</span><span class="date">06/2021 - 09/2023</span></div>
   <ul>
     <li>Took part in the full lifecycle (analysis, testing, implementation) of trust domain features, delivered to client satisfaction.</li>
@@ -69,52 +75,59 @@
     <li>Wrote reusable, clean and readable code, making future changes faster and safer.</li>
   </ul>
 </div>
-<div class="job">
+<div class="entry">
   <div class="row"><span><b>Full Stack Web Developer Trainee</b> | Boolean Careers, Milan, Italy</span><span class="date">09/2020 - 03/2021</span></div>
   <ul>
     <li>Intensive 6-month full-time bootcamp with daily hands-on projects: HTML, CSS/SASS, Bootstrap, JavaScript (jQuery, Vue.js), PHP and OOP, MySQL, Laravel.</li>
   </ul>
 </div>
 
-<h2>Selected Projects</h2>
-<div class="proj">
-  <p><b>Invoice Agent</b> - AI agent for accounts-payable invoice checks (personal project, live demo, github.com/alessiogarifo92/invoice-agent)</p>
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row"><span><b>Invoice Agent</b> | AI agent for accounts-payable invoice checks | github.com/alessiogarifo92/invoice-agent</span><span class="date">2026</span></div>
   <ul>
-    <li>Reads PDF invoices, matches them to POs, contracts and vendor data, and proposes Approve / Clarify / Block; deterministic rules first, a bounded read-only agent that can only raise the risk, a human makes the final call.</li>
-    <li>Detects bank-detail fraud, duplicates, price drift and prompt injection hidden in PDFs; evals: rules recall 1.0 on 11 anomaly types, 95.7% extraction accuracy, 15/15 correct end-to-end actions.</li>
-    <li>FastAPI with a Postgres job queue and a hash-chained audit log; Helm chart on Kubernetes (Gateway API, Pod Security restricted, NetworkPolicies, eval CronJobs) installed on kind in CI.</li>
+    <li>Python/FastAPI service that reads PDF invoices, matches them to purchase orders, contracts and vendor data, and proposes Approve, Clarify or Block; deterministic rules first, a bounded read-only LLM agent that can only raise the risk, a person makes the final call.</li>
+    <li>Detects bank-detail fraud, duplicates, price drift and prompt injection hidden in PDFs; measured with evals: rules recall 1.0 on 11 anomaly types, 95.7% extraction accuracy, 15/15 correct end-to-end actions.</li>
+    <li>Deployed on Kubernetes with a Helm chart: API and worker as separate Deployments, Gateway API ingress, Pod Security restricted, default-deny NetworkPolicies, eval CronJobs; installed on a kind cluster in CI on every pull request.</li>
+    <li>PostgreSQL job queue (SKIP LOCKED with leases), SHA-256 hash-chained audit log, least-privilege database roles; ruff, mypy strict and pytest in CI; live demo at zero hosting cost.</li>
   </ul>
-  <p class="stack">Python, FastAPI, PostgreSQL, SQLAlchemy, Gemini, Langfuse, Vue 3, Docker, Kubernetes, Helm, GitHub Actions</p>
+  <p class="tech">Tech: Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Gemini, Langfuse, Vue 3, TypeScript, Docker, Kubernetes, Helm, GitHub Actions</p>
 </div>
-<div class="proj">
-  <p><b>Drift CI</b> - GitHub Action and CLI (personal project, github.com/alessiogarifo92/drift-ci)</p>
+<div class="entry">
+  <div class="row"><span><b>Drift CI</b> | GitHub Action and CLI | github.com/alessiogarifo92/drift-ci</span><span class="date">2026</span></div>
   <ul>
-    <li>Flags lines in docs and AI-agent context files (AGENTS.md, CLAUDE.md, .cursorrules) that reference paths, scripts, Make targets or env vars a pull request renamed or removed.</li>
+    <li>Flags lines in docs and AI-agent context files (AGENTS.md, CLAUDE.md, .cursorrules) that reference paths, scripts, Make targets or environment variables a pull request renamed or removed.</li>
   </ul>
-  <p class="stack">TypeScript, Node.js, GitHub Actions, Git, Vitest</p>
+  <p class="tech">Tech: TypeScript, Node.js, GitHub Actions, Git, Vitest</p>
 </div>
-<div class="proj">
-  <p><b>SpesaSmart NL</b> - Supermarket offer comparison PWA (personal project, live demo)</p>
+<div class="entry">
+  <div class="row"><span><b>SpesaSmart NL</b> | Supermarket offer comparison web app | github.com/alessiogarifo92/spesasmart-nl</span><span class="date">2026</span></div>
   <ul>
-    <li>Compares products across Dutch chains and plans the cheapest 1-3 store trip; Next.js app plus a BullMQ ingestion worker sharing PostgreSQL via Prisma.</li>
+    <li>Compares products across Dutch supermarket chains and plans the cheapest 1-3 store trip; Next.js app plus a BullMQ ingestion worker sharing PostgreSQL through Prisma.</li>
   </ul>
-  <p class="stack">Next.js, React, TypeScript, PostgreSQL, Prisma, Redis, BullMQ</p>
+  <p class="tech">Tech: Next.js, React, TypeScript, PostgreSQL, Prisma, Redis, BullMQ, Vitest, Playwright</p>
 </div>
-<div class="proj">
-  <p><b>Mix &amp; Splash</b> - Mobile puzzle game for Android and web (personal project, playable demo on the portfolio)</p>
+<div class="entry">
+  <div class="row"><span><b>Mix &amp; Splash</b> | Mobile puzzle game for Android and web | playable demo on the portfolio</span><span class="date">2026</span></div>
   <ul>
-    <li>100 levels in 10 themed stages, each with a solution verified in simulation; levels generated and checked in CI.</li>
-    <li>Unit tests with Vitest and end-to-end tests with Playwright; Android build with Capacitor.</li>
+    <li>100 levels in 10 themed stages, each with a solution verified in simulation and checked in CI; unit tests with Vitest, end-to-end tests with Playwright, Android build with Capacitor.</li>
   </ul>
-  <p class="stack">TypeScript, Phaser, Vite, Capacitor, PWA, Vitest, Playwright</p>
+  <p class="tech">Tech: TypeScript, Phaser, Vite, Capacitor, PWA, Vitest, Playwright</p>
 </div>
-<h2>Earlier Experience</h2>
-<p><b>Customer Care &amp; Banking Back Office Clerk</b> | GFT Technologies, Florence, Italy | 03/2013 - 07/2015: credit-card customer support and payment processing on AS400 systems.</p>
-<p><b>International roles in hospitality, wine production and sales</b> | Italy, UK and Australia | 07/2015 - 03/2020: including team leader managing a team of 6; customer-facing, quality-control and operational roles.</p>
+
+<h2>Additional Experience</h2>
+<div class="entry tight">
+  <div class="row"><span><b>Customer Care &amp; Banking Back Office Clerk</b> | GFT Technologies, Florence, Italy</span><span class="date">03/2013 - 07/2015</span></div>
+  <p>Credit-card customer support and payment processing on AS400 systems.</p>
+</div>
+<div class="entry tight">
+  <div class="row"><span><b>Hospitality, Wine Production and Sales roles</b> | Italy, United Kingdom and Australia</span><span class="date">07/2015 - 03/2020</span></div>
+  <p>Team leader managing a team of 6; customer-facing, quality-control and operational roles.</p>
+</div>
 
 <h2>Education</h2>
-<p><b>Certificate, Full Stack Web Development (full-time bootcamp)</b> | Boolean, Milan, Italy | 09/2020 - 03/2021</p>
-<p><b>Technical High School Diploma in Surveying</b> | ISIS Gramsci-Keynes, Prato, Italy | 09/2006 - 07/2011</p>
+<div class="entry tight"><div class="row"><span><b>Certificate, Full Stack Web Development (full-time bootcamp)</b> | Boolean, Milan, Italy</span><span class="date">09/2020 - 03/2021</span></div></div>
+<div class="entry tight"><div class="row"><span><b>Technical High School Diploma in Surveying</b> | ISIS Gramsci-Keynes, Prato, Italy</span><span class="date">09/2006 - 07/2011</span></div></div>
 
 <h2>Languages</h2>
 <p>Italian (native), English (professional working proficiency)</p>
